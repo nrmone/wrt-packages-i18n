@@ -27,9 +27,13 @@ jobs:
       - name: 创建/前移当日数据 tag（Asia/Shanghai）
         run: |
           set -euo pipefail
-          # 版本号 = v年.月.日（用户所在时区）。同一天多次合并 → 同一个 tag，
+          # 版本号 = v年.月.日（用户所在时区），月、日不补零，如 v2026.12.6。
+          # 不补零的原因：jsDelivr 的 @latest 按 semver 规则匹配 tag，而 semver 禁止
+          # 数字段前导零——v2026.12.06 不是合法 semver，jsDelivr 永远匹配不到，
+          # @latest 会一直退化成默认分支（2026-12-06 实测）。
+          # 同一天多次合并 → 同一个 tag，
           # 用 -f 前移到当天最新 commit，保证"v日期 = 当天数据的最新状态"。
-          TAG="v$(TZ=Asia/Shanghai date +%Y.%m.%d)"
+          TAG="v$(TZ=Asia/Shanghai date +%Y.%-m.%-d)"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git tag -fa "$TAG" -m "数据发版 $TAG"

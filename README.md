@@ -114,7 +114,7 @@ iStore 来源行的 `cat` 由 iStore 自带的英文标签（`META_TAGS`）自�
 1. 改 `data/*.tsv`（或从 `data/todo.tsv` 认领一行来补）。
 2. 本地跑 `uv run tools/check.py --check`，确认绿色。
 3. 提 PR。CI 会自动跑 `--check`，绿了才能合。
-4. 合并到 main 后，GitHub Actions 自动打 `vYYYY.MM.DD` 的 tag——**必须打 tag**：jsDelivr 对无 tag 的仓库，`@latest` 会退化成默认分支（缓存最长十几小时），你会看到"数据改了但客户端还是旧的、还拿不到可信版本号"。
+4. 合并到 main 后，GitHub Actions 自动打 `vYYYY.M.D` 的 tag（月、日不补零，如 `v2026.12.6`）——**必须打 tag，且 tag 必须是合法 semver**：jsDelivr 对无 tag 的仓库、或 tag 不是合法 semver 的仓库（semver 禁止数字段带前导零，补零的 `v2026.12.06` 就不合法），`@latest` 都会退化成默认分支，你会看到"数据改了但客户端还是旧的、还拿不到可信版本号"。
 
 main 受分支保护：禁止直接推送，一切改动走 PR。
 
