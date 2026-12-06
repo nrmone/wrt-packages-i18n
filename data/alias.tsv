@@ -1,0 +1,7 @@
+alias	pkg
+Tailscale	luci-app-tailscale-community
+base	luci-base
+battstatus	luci-mod-battstatus
+dashboard	luci-mod-dashboard
+dsl	luci-mod-dsl
+minieap	luci-proto-minieap

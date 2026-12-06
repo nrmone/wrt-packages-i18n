@@ -1,0 +1,12 @@
+# 计划/评审记录（本地工作产物，不进仓库）
+plans/
+
+# 抓来的上游原文（iStore Makefile、官方 Packages 索引等）。
+# 不进 git 有两个原因：① 它们是上游许可下的副本，不能跟着本仓库的 CC0 一起发布；
+# ② 单个 Packages 索引就 1.4 MB，每次重新生成都会变，diff 全是噪声。
+.cache/
+
+# Python 临时产物（tools/ 是零依赖脚本，不该出现虚拟环境）
+__pycache__/
+*.pyc
+.venv

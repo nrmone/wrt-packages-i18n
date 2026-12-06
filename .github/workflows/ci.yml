@@ -1,0 +1,29 @@
+name: CI
+
+# 触发：对 main 的 PR + 直接 push 到 main。目的：任何改动都过一遍 check.py --check。
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+# 只读即可：本 workflow 只跑校验脚本，不改任何东西。
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # check.py 零依赖（只用标准库），但仓库约定用 uv run 调用，这里装上 uv 保持一致。
+      - name: 安装 uv
+        run: pip install uv
+
+      - name: 校验数据（tools/check.py --check）
+        run: uv run tools/check.py --check
