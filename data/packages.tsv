@@ -276,3 +276,4 @@ luci-app-xteve	Xteve	Xteve是一个在线电视源的代理工具。	多媒体
 luci-app-xunlei	迅雷下载	迅雷是一个常用的下载工具。本插件可部署 cnk3x 封装的 Docker 版迅雷。	下载
 luci-app-zdinnav	智淀导航	智淀导航：网页书签管理工具，搭建专属于你的导航网站。	网络
 luci-app-zerotier	ZeroTier	非常简单易用的内网穿透工具，能实现虚拟局域网的组建。	组网与内网穿透
+坏数据测试	测试	仅用于验证 CI 拦截与分支保护，验证完即删。	
