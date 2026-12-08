@@ -16,7 +16,7 @@ luci-app-airplay2	AirPlay2	把软路由变成 AirPlay 音箱	多媒体
 luci-app-alist	alist网盘	一个支持多存储的文件列表程序，提供 WEB 界面和 WebDAV 服务。（将由 OpenList 接任）	网络
 luci-app-aliyundrive-webdav	阿里云盘WebDAV	阿里云盘WebDAV服务，主要使用场景为配合支持WebDAV协议的客户端实现直接观看云盘视频内容，支持上传文件，但受限于WebDAV协议不支持文件秒传。	网络
 luci-app-amule	aMule 下载	aMule(eMule/eD2k) P2P 下载工具的 LuCI 界面。	下载
-luci-app-antiblock	AntiBlock	AntiBlock 的 Web 配置界面。	网络
+luci-app-antiblock	AntiBlock	AntiBlock 的 Web 配置界面：监控指定域名的 DNS 响应，并按响应动态添加经指定接口的主机路由。	网络
 luci-app-ap-modem	访问AP/光猫	让局域网客户端访问不同子网的AP或光猫（只支持 OpenWRT 21 以上）	网络
 luci-app-apinger	Apinger 网络监测	Apinger 网络连通性监测工具的 LuCI 界面。	监控与通知
 luci-app-appfilter	应用过滤	OAF 应用过滤功能的 LuCI 界面。	网络
@@ -256,7 +256,7 @@ luci-app-transmission	Transmission	专业磁力种子下载工具	下载
 luci-app-travelmate	Travelmate	Travelmate 移动路由自动上行(多 WLAN 切换)的 LuCI 界面。	网络
 luci-app-ttyd	ttyd 网页终端	ttyd：在网页中共享终端的命令行工具。	工具
 luci-app-typecho	TypeCho博客	TypeCho 是一个轻量级博客。	网络
-luci-app-ua2f	ua2f	ua2f 的 LuCI 配置界面。	校园网与认证
+luci-app-ua2f	ua2f	UA2F 的 LuCI 配置界面：改写路由器本机发出 HTTP 请求的 User-Agent 等指纹，避免校园网等认证系统识别并封禁路由器共享上网。	校园网与认证
 luci-app-ubuntu2	Ubuntu	带Web远程桌面的高性能Docker版Ubuntu。	系统
 luci-app-udpxy	udpxy	udpxy是UDP到HTTP的多播流量中继守护程序	服务
 luci-app-uhttpd	uHTTPd	uHTTPd服务配置	服务
@@ -279,7 +279,7 @@ luci-app-vsftpd	FTP服务器	一个完全免费的、开放源代码的ftp服务
 luci-app-wan-mac	MAC地址生成器	方便地修改WAN口MAC地址，可指定前缀随机生成MAC地址.（只支持 OpenWRT 21 以上）	网络
 luci-app-watchcat	Watchcat 看门狗	Watchcat 网络监测守护(断网自动重启/重连)的 LuCI 界面。	监控与通知
 luci-app-wechatpush	微信推送	wechatpush 微信消息推送的 LuCI 界面。	监控与通知
-luci-app-weechat	WeeChat IRC	WeeChat IRC 客户端的 LuCI 支持（默认 weechat-minimal 无头守护进程）。	工具
+luci-app-weechat	WeeChat IRC	WeeChat IRC 客户端的 LuCI 支持（默认 weechat-minimal 无头守护进程）。	监控与通知
 luci-app-wifihistory	WiFi 连接历史	查看 Wi-Fi 连接历史记录，支持清空记录。	监控与通知
 luci-app-wifischedule	WiFi 定时开关	按计划定时开关 WiFi 的 LuCI 界面。	网络
 luci-app-wol	网络唤醒	Wake-on-LAN 网络唤醒的 LuCI 界面。	网络
