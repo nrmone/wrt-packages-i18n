@@ -1,13 +1,14 @@
 pkg	zh	note	cat
-luci-app-3cat	3CAT 端口转发	基于 3proxy 的简单端口转发配置界面。	
-luci-app-3ginfo-lite	3G 信息查看	查看移动网络(3G/4G)连接参数的 LuCI 界面。	
+luci-app-3cat	3CAT 端口转发	基于 3proxy 的简单端口转发配置界面。	网络
+luci-app-3ginfo-lite	3G 信息查看	查看移动网络(3G/4G)连接参数的 LuCI 界面。	网络
 luci-app-51ddns	51DDNS 远程控制	51DDNS 内网穿透与远程控制，需要 51DDNS 账户。支持网页穿透、SSH、远程桌面、文件管理和动态 DNS；新版自动兼容官方 frpc 0.51.3，0.52.0 及以上使用 TOML。	组网与内网穿透
 luci-app-LingTiGameAcc	灵缇加速器	灵缇游戏加速器	网络
-luci-app-acl	ACL 访问控制	LuCI 账户与访问控制(ACL)管理模块。	
-luci-app-acme	ACME 证书	ACME(Let's Encrypt)证书自动签发的 LuCI 界面。	
+luci-app-acl	ACL 访问控制	LuCI 账户与访问控制(ACL)管理模块。	系统
+luci-app-acme	ACME 证书	ACME(Let's Encrypt)证书自动签发的 LuCI 界面。	系统
 luci-app-adblock	Adblock 广告屏蔽	Adblock 广告屏蔽工具的 LuCI 配置界面。	DNS与广告屏蔽
 luci-app-adblock-fast	快速广告屏蔽	adblock-fast 广告屏蔽服务的 Web 配置界面。	DNS与广告屏蔽
-luci-app-advanced-reboot	高级重启	在支持双分区的路由器上切换分区重启，并提供关机功能。	
+luci-app-adguardhome	AdGuard Home	AdGuard Home 网络级广告与跟踪屏蔽（DNS 过滤）服务的 LuCI 管理界面。	DNS与广告屏蔽
+luci-app-advanced-reboot	高级重启	在支持双分区的路由器上切换分区重启，并提供关机功能。	系统
 luci-app-agent2api	Agent2API	AI 路由网关与 Agent 客户端接管：统一模型接口、账号路由、网关密钥与请求报表。	人工智能
 luci-app-agentflow	AgentFlow	AgentFlow 提供项目、编码代理与工程工作流编排 Web UI。	人工智能
 luci-app-airconnect	AirConnect	让 UPnP/Sonos 和 Chromecast 设备支持 AirPlay 音频串流	多媒体
@@ -15,87 +16,92 @@ luci-app-airplay2	AirPlay2	把软路由变成 AirPlay 音箱	多媒体
 luci-app-alist	alist网盘	一个支持多存储的文件列表程序，提供 WEB 界面和 WebDAV 服务。（将由 OpenList 接任）	网络
 luci-app-aliyundrive-webdav	阿里云盘WebDAV	阿里云盘WebDAV服务，主要使用场景为配合支持WebDAV协议的客户端实现直接观看云盘视频内容，支持上传文件，但受限于WebDAV协议不支持文件秒传。	网络
 luci-app-amule	aMule 下载	aMule(eMule/eD2k) P2P 下载工具的 LuCI 界面。	下载
-luci-app-antiblock	AntiBlock	AntiBlock 的 Web 配置界面。	
+luci-app-antiblock	AntiBlock	AntiBlock 的 Web 配置界面。	网络
 luci-app-ap-modem	访问AP/光猫	让局域网客户端访问不同子网的AP或光猫（只支持 OpenWRT 21 以上）	网络
-luci-app-apinger	Apinger 网络监测	Apinger 网络连通性监测工具的 LuCI 界面。	
-luci-app-appfilter	应用过滤	OAF 应用过滤功能的 LuCI 界面。	
+luci-app-apinger	Apinger 网络监测	Apinger 网络连通性监测工具的 LuCI 界面。	监控与通知
+luci-app-appfilter	应用过滤	OAF 应用过滤功能的 LuCI 界面。	网络
 luci-app-arcadia	Arcadia 一站式代码自动化运维平台	写脚本、跑定时任务、服务托管、消息聚合、AI Agent 运行基座，一个面板搞定全流程	网络
-luci-app-argon-config	Argon 主题设置	Argon 主题的个性化配置界面。	
+luci-app-argon-config	Argon 主题设置	Argon 主题的个性化配置界面。	系统
 luci-app-aria2	Aria2下载器	Aria2是一款自由、跨平台命令行界面的下载管理器	下载
 luci-app-arpbind	ARP绑定	IP/MAC绑定	网络
-luci-app-attendedsysupgrade	辅助系统升级	引导式固件升级(attended sysupgrade)的 LuCI 界面。	
-luci-app-autoreboot	定时重启	按计划自动重启设备的 LuCI 界面。	
+luci-app-attendedsysupgrade	辅助系统升级	引导式固件升级(attended sysupgrade)的 LuCI 界面。	系统
+luci-app-autoreboot	定时重启	按计划自动重启设备的 LuCI 界面。	系统
 luci-app-autotimeset	定时设置	定时设置包括：定时重启、定时关机、定时重启网络	系统
-luci-app-babeld	Babel 路由	Babel 路由协议守护进程(babeld)的 LuCI 界面。	
+luci-app-babeld	Babel 路由	Babel 路由协议守护进程(babeld)的 LuCI 界面。	网络
 luci-app-baidudrive	百度网盘	百度网盘 iStoreOS 版	NAS
 luci-app-baidupcs-web	BaiduPCS-Web	基于BaiduPCS-Go, 可以让你高效的使用百度云。	网络
-luci-app-banip	banIP 封禁	banIP 恶意 IP 自动封禁工具的 LuCI 界面。	
-luci-app-bcp38	BCP38 防欺骗	BCP38 入口过滤(防 IP 地址欺骗)的 LuCI 界面。	
+luci-app-banip	banIP 封禁	banIP 恶意 IP 自动封禁工具的 LuCI 界面。	网络
+luci-app-bcp38	BCP38 防欺骗	BCP38 入口过滤(防 IP 地址欺骗)的 LuCI 界面。	网络
 luci-app-bitsrunlogin-go	Srun 校园认证	BitSrunLoginGo：校园网深信服(Srun)自动登录认证。	校园网与认证
-luci-app-bmx7	BMX7 路由	BMX7 无线 mesh 路由协议的 LuCI 界面。	
+luci-app-bmx7	BMX7 路由	BMX7 无线 mesh 路由协议的 LuCI 界面。	网络
 luci-app-cd8021x	802.1X 认证	有线 IEEE 802.1X 认证的 LuCI 配置页面。	校园网与认证
 luci-app-chinesesubfinder	ChineseSubFinder中文字幕	ChineseSubFinder是一个中文字幕平台。	多媒体
-luci-app-chrony	Chrony 时间同步	Chrony NTP 时间同步的 LuCI 界面。	
+luci-app-chrony	Chrony 时间同步	Chrony NTP 时间同步的 LuCI 界面。	系统
 luci-app-cifs-mount	CIFS 网络挂载	SMB/CIFS 网络存储挂载的 LuCI 界面。	NAS
-luci-app-clamav	ClamAV 杀毒	ClamAV 防病毒扫描的 LuCI 界面。	
+luci-app-cjdns	cjdns 加密网络	cjdns 加密覆盖网络（P2P 加密路由）协议的 LuCI 配置界面。	网络
+luci-app-clamav	ClamAV 杀毒	ClamAV 防病毒扫描的 LuCI 界面。	工具
 luci-app-claude-code	Claude Code	在 iStoreOS 上安装并通过浏览器终端运行 Anthropic Claude Code 编码代理。	人工智能
 luci-app-clouddrive2	CloudDrive2	CloudDrive 是一个强大的多云盘管理工具，为用户提供包含云盘本地挂载的一站式的多云盘解决方案。	服务
-luci-app-cloudflared	Cloudflare 隧道	Cloudflare Zero Trust 隧道(cloudflared)的 LuCI 界面。	
+luci-app-cloudflared	Cloudflare 隧道	Cloudflare Zero Trust 隧道(cloudflared)的 LuCI 界面。	组网与内网穿透
 luci-app-cloudreve	Cloudreve 私有云盘	支持多家存储驱动的自建网盘系统，Web 界面管理文件、分享、WebDAV。	NAS
 luci-app-codeserver	CodeServer	一个在线版本的VSCode，可以在线开发。	网络
 luci-app-codex	Codex	在 iStoreOS 上安装并通过浏览器终端运行 OpenAI Codex 编码代理。	人工智能
 luci-app-codex-istore	Codex CLI for iStoreOS（社区插件）	在 iStoreOS 中管理 Codex CLI 的社区插件。	工具
-luci-app-commands	自定义命令	在 LuCI 中配置并执行自定义 Shell 命令。	
+luci-app-commands	自定义命令	在 LuCI 中配置并执行自定义 Shell 命令。	工具
 luci-app-control-webrestriction	简单网络管控	简单的网络管控工具集，限制上网时间，限制访问网站等	网络
 luci-app-control-weburl	简单网络管控	简单的网络管控工具集，限制上网时间，限制访问网站等	网络
-luci-app-coovachilli	CoovaChilli 门户	CoovaChilli 认证门户(captive portal)的 LuCI 界面。	
-luci-app-cpufreq	CPU 调频	CPU 频率调节(cpufreq)的 LuCI 界面。	
+luci-app-coovachilli	CoovaChilli 门户	CoovaChilli 认证门户(captive portal)的 LuCI 界面。	校园网与认证
+luci-app-cpufreq	CPU 调频	CPU 频率调节(cpufreq)的 LuCI 界面。	系统
 luci-app-cpulimit	CPU频率限制	CPU频率限制是一款可以调整CPU占用率的插件	系统
-luci-app-crowdsec-firewall-bouncer	CrowdSec 防火墙联动	CrowdSec 入侵防护的防火墙联动(bouncer)配置界面。	
-luci-app-csshnpd	NoPorts 远程访问	NoPorts(sshnpd)守护进程的配置界面，提供基于 SSH 的安全远程访问。	
+luci-app-crowdsec-firewall-bouncer	CrowdSec 防火墙联动	CrowdSec 入侵防护的防火墙联动(bouncer)配置界面。	网络
+luci-app-cshark	CloudShark 抓包	CloudShark 抓包工具的 LuCI 界面（捕获的报文可上传 CloudShark 平台分析）。	网络
+luci-app-csshnpd	NoPorts 远程访问	NoPorts(sshnpd)守护进程的配置界面，提供基于 SSH 的安全远程访问。	组网与内网穿透
 luci-app-cupsd	CUPS打印服务	CUPS是苹果公司为MacOS和其他类似UNIX的操作系统开发的基于标准的开源打印系统。	工具
 luci-app-dae	DAE 代理	DAE 透明代理的 LuCI 界面。	代理与VPN
 luci-app-daed	DAE 服务端	DAE 代理服务端(daed)的 LuCI 界面。	代理与VPN
-luci-app-dawn	DAWN 无线引导	DAWN 多 AP 无线频段引导/漫游管理的 LuCI 界面。	
-luci-app-dcwapd	双频 WiFi AP	双通道 Wi-Fi AP 守护进程(dcwapd)的配置模块。	
-luci-app-ddns	动态 DNS	动态 DNS 客户端(ddns-scripts)的 LuCI 界面。	
+luci-app-dawn	DAWN 无线引导	DAWN 多 AP 无线频段引导/漫游管理的 LuCI 界面。	网络
+luci-app-dcwapd	双频 WiFi AP	双通道 Wi-Fi AP 守护进程(dcwapd)的配置模块。	网络
+luci-app-ddns	动态 DNS	动态 DNS 客户端(ddns-scripts)的 LuCI 界面。	网络
 luci-app-ddns-go	DDNS-GO	DDNS-GO自动获得你的公网IPv4或IPv6地址，并解析到对应的域名服务。（从6.x之前版本升级需卸载重装）	网络
 luci-app-ddnsto	DDNSTO路由远程	DDNSTO内网穿透，可以外网远程你的路由器	组网与内网穿透
 luci-app-demon	容器魔王	【魔王现世】为 iStoreOS 特制，收益更高。每月至高可赚「千元」，现在上线秒领「30天20%收益加成」，挂机托管自动赚米，拿到手软！替代网心云的「容器魔方」。	网络
 luci-app-diskman	DiskMan磁盘管理	一个简单的磁盘管理 LuCI 插件，支持磁盘分区、格式化，支持 RAID / btrfs-raid / btrfs-快照管理	系统
-luci-app-docker	Docker	Docker 容器管理的 LuCI 界面。	
+luci-app-docker	Docker	Docker 容器管理的 LuCI 界面。	Docker
 luci-app-dockergo	DockerGo	自用的Docker市场	Docker
-luci-app-dockerman	Docker 管理器	DockerMan：Docker 容器管理的 LuCI 界面。	
+luci-app-dockerman	Docker 管理器	DockerMan：Docker 容器管理的 LuCI 界面。	Docker
 luci-app-dockermanager	Docker管理	更简单专业的 Docker 管理器，加速更快更方便.	Docker
 luci-app-dpanel	DPanel 可视化面板	轻量化 docker 可视化管理面板。	网络
 luci-app-drawio	DrawIO绘图	DrawIO是运行在浏览器中的在线绘图工具。	多媒体
 luci-app-dsh	DSH	DeepSeek Harness Web 工作台，提供模型、会话、工具、审批和插件能力，并在受控 Docker 容器中运行。	Docker
-luci-app-dufs	dufs 文件服务	dufs 文件共享(WebDAV)服务的 LuCI 界面。	
-luci-app-dump1090	dump1090 航班追踪	dump1090 航空 ADS-B 信号解码(航班追踪)的 LuCI 界面。	
-luci-app-email	邮件中继	邮件服务器/邮件中继(EmailRelay)配置的 LuCI 应用。	
+luci-app-dufs	dufs 文件服务	dufs 文件共享(WebDAV)服务的 LuCI 界面。	NAS
+luci-app-dump1090	dump1090 航班追踪	dump1090 航空 ADS-B 信号解码(航班追踪)的 LuCI 界面。	工具
+luci-app-dynapoint	DynaPoint 动态AP	DynaPoint 动态创建无线接入点（AP）工具的 LuCI 配置界面。	网络
+luci-app-email	邮件中继	邮件服务器/邮件中继(EmailRelay)配置的 LuCI 应用。	服务
 luci-app-emby	Emby影院	Emby是一个多媒体串流平台，可以让您方便地管理和串流您的媒体。	多媒体
 luci-app-emmc-health	eMMC健康检测	eMMC 健康检测工具，用于图形化查看 eMMC 品牌、型号、容量、寿命估算、Pre EOL 状态。	系统
-luci-app-eoip	EoIP 隧道	EoIP(以太网 over IP)隧道的 LuCI 界面。	
+luci-app-eoip	EoIP 隧道	EoIP(以太网 over IP)隧道的 LuCI 界面。	组网与内网穿透
 luci-app-eqos	IP限速	简单的IP限速控制服务	网络
-luci-app-example	示例应用	LuCI JS 应用的示例模板。	
+luci-app-example	示例应用	LuCI JS 应用的示例模板。	开发工具
 luci-app-excalidraw	Excalidraw画板	Excalidraw是支持多人协同的私有化在线画板工具。	多媒体
 luci-app-fastnet	FastNet 网络测速	FastNet 提供网络测速与网络诊断 Web UI，默认端口 3200。	组网与内网穿透
 luci-app-feishuvpn	飞鼠p2p组网	飞鼠P2P组网工具，通过NAT穿透技术实现两端无公网IP设备之间的直接通信	组网与内网穿透
-luci-app-filebrowser	文件浏览器	File Browser 网页文件管理的 LuCI 模块。	
-luci-app-filebrowser-go	文件浏览器Go	FileBrowser(Go 版)网页文件管理的 LuCI 应用。	
-luci-app-filemanager	文件管理器	LuCI 文件管理器模块。	
-luci-app-firewall	防火墙	防火墙与端口转发配置应用。	
+luci-app-filebrowser	文件浏览器	File Browser 网页文件管理的 LuCI 模块。	NAS
+luci-app-filebrowser-go	文件浏览器Go	FileBrowser(Go 版)网页文件管理的 LuCI 应用。	NAS
+luci-app-filemanager	文件管理器	LuCI 文件管理器模块。	NAS
+luci-app-firewall	防火墙	防火墙与端口转发配置应用。	网络
 luci-app-floatip	浮动网关	浮动网关可以让你在内网有两个相互备份的网关，出现问题会相互切换。	网络
 luci-app-fogvdn	梨享雾计算OpenFog	梨享雾计算（OpenFog）通过利用闲置设备的网络、算力和存储资源，为用户提供零门槛的闲置资源创收平台。无需复杂操作，只需简单几步，3分钟即可将家中NAS、路由器或主机构建成智能节点，兼容主流硬件，不干扰日常使用。无论你是科技发烧友还是普通用户，都能轻松开启设备24小时智能创收。	网络
 luci-app-frpc	frpc	frp是一个专注于内网穿透的高性能的反向代理应用，支持 TCP、UDP、HTTP、HTTPS 等多种协议。可以将内网服务以安全、便捷的方式通过具有公网IP节点的中转暴露到公网。	组网与内网穿透
 luci-app-frps	frps	frp是一个专注于内网穿透的高性能的反向代理应用，支持 TCP、UDP、HTTP、HTTPS 等多种协议。可以将内网服务以安全、便捷的方式通过具有公网IP节点的中转暴露到公网。	组网与内网穿透
-luci-app-fwknopd	端口敲门	fwknop 端口敲门(Port Knocking)防火墙守护进程的配置界面。	
+luci-app-fwknopd	端口敲门	fwknop 端口敲门(Port Knocking)防火墙守护进程的配置界面。	网络
 luci-app-gogs	Gogs服务	一款极易搭建的自助Git服务。	网络
 luci-app-gost	GOST 代理	GOST(GO Simple Tunnel)代理工具的 LuCI 界面。	代理与VPN
 luci-app-gowebdav	Go-WebDAV	OpenWrt-WebDAV服务端，可为OpenWrt开启WebDav服务。	网络
+luci-app-haproxy-tcp	HAProxy TCP 负载均衡	为多台 Shadowsocks 服务器做 HAProxy TCP 负载均衡与高可用的配置界面。	代理与VPN
 luci-app-hd-idle	硬盘休眠	硬盘的空闲时间超过设定值以后自动休眠硬盘	系统
 luci-app-heimdall	Heimdall	Heimdall 应用程序仪表板是所有 Web 应用程序的仪表板。不过，它不需要仅限于应用程序，您可以添加任何您喜欢的链接	服务
 luci-app-hermes	Hermes	运行在您的服务器上的自我改进型人工智能代理。它采用跨会话累积的分层内存、在您离线时运行的定时任务调度程序，以及自动保存可重用程序的技能系统。	Docker
+luci-app-hnet	Homenet 家庭网络	Homenet 家庭网络控制协议（HNCP）的状态与配置界面（家庭网络自动配置、维护 ULA 前缀）。	网络
 luci-app-homeassistant	Home Assistant	开源智能家居系统，将本地控制和隐私放在首位。	服务
 luci-app-homebox	Homebox内网测速	Homebox是一款局域网测速工具	网络
 luci-app-homeproxy	HomeProxy	HomeProxy：ImmortalWrt 的现代代理平台(ARM64/AMD64)。	代理与VPN
@@ -103,7 +109,7 @@ luci-app-htreader	HTReader在线读书	HTReader 是一个网页版本在线读�
 luci-app-https-dns-proxy	DoH 代理	DNS Over HTTPS(DoH)代理的 Web 配置界面。	DNS与广告屏蔽
 luci-app-immich	immich相册	Immich 是一个自我托管的照片和视频管理解决方案。	多媒体
 luci-app-ipsec-vpnd	IPSec VPN 服务端	IPSec VPN 服务端(IKEv1 + PSK + Xauth)的 LuCI 界面。	代理与VPN
-luci-app-irqbalance	IRQ 均衡	irqbalance 中断(IRQ)负载均衡的 LuCI 界面。	
+luci-app-irqbalance	IRQ 均衡	irqbalance 中断(IRQ)负载均衡的 LuCI 界面。	系统
 luci-app-istoredup	iStoreDup	iStoreOS 容器版。此插件已废弃，iStoreOS 请使用更方便的「ShadoWRT」，保留此插件仅为其他系统体验 iStoreOS 之用	系统
 luci-app-istoreenhance	KSpeeder(原iStore增强)	KSpeeder 为 Docker 镜像、软件包/文件下载和 GitHub/GitLab 公开仓库克隆提供网络加速。	NAS
 luci-app-istorepanel	1Panel	1Panel 是新一代的 Linux 服务器运维管理面板	网络
@@ -111,26 +117,27 @@ luci-app-istorerouter	iStoreRouter	为 iStoreOS 提供路由状态、网络配�
 luci-app-ittools	开发工具集	开发工具集是集成了很多有用的网页工具。	网络
 luci-app-jackett	Jackett	Jackett 是维护索引器抓取和翻译逻辑的单一存储库 - 消除了其他应用程序的负担。	NAS
 luci-app-jellyfin	Jellyfin私有影院	Jellyfin是一个免费自由的媒体系统软件，可以让您方便地管理和串流您的媒体。部分机型无需配置即可支持硬件转码：Easepi ARS2；RK35xx 系列。	多媒体
-luci-app-k3screenctrl	K3 屏幕控制	斐讯 K3 路由器屏幕控制的 LuCI 界面。	
+luci-app-k3screenctrl	K3 屏幕控制	斐讯 K3 路由器屏幕控制的 LuCI 界面。	系统
 luci-app-kaiplus	酷友社KAI	酷友社KAI 解决各种问题，加速软件安装	人工智能
-luci-app-keepalived	Keepalived 高可用	Keepalived VRRP 故障转移(高可用)的 LuCI 界面。	
+luci-app-keepalived	Keepalived 高可用	Keepalived VRRP 故障转移(高可用)的 LuCI 界面。	网络
 luci-app-kimi	Kimi Code	在 iStoreOS 上安装并通过浏览器终端运行 Moonshot AI Kimi Code 编码代理。	人工智能
 luci-app-kodexplorer	可道云	一款快捷高效的私有云和在线文档管理系统，为个人网站、企业私有云部署、网络存储、在线文档管理、在线办公等提供安全可控，简便易用、可高度定制的私有云产品。采用windows风格界面、操作习惯，无需适应即可快速上手，支持几百种常用文件格式的在线预览，可扩展易定制。	NAS
 luci-app-ksmbd	ksmbd 文件共享	ksmbd 内核态 SMB 文件服务器的网络共享配置。	NAS
 luci-app-lan-scanner	局域网设备扫描	用于按CIDR网段扫描局域网内的在线、未响应和离线设备，支持扫描进度显示、MAC地址识别、历史设备状态区分和结果筛选。	网络
 luci-app-lan-wake	局域网设备唤醒	用于图形化管理局域网Wake-on-LAN设备，支持设备卡片、在线检测、状态展示、远程唤醒和拖动排序。	网络
 luci-app-lanraragi	LANraragi电子书	LANraragi是一个开源的电子书、漫画管理平台。	多媒体
-luci-app-ledtrig-rssi	LED 信号触发	按 WiFi 信号强度(RSSI)触发 LED 的配置界面。	
-luci-app-ledtrig-switch	LED 交换机触发	按交换机状态触发 LED 的 LuCI 界面。	
-luci-app-ledtrig-usbport	LED USB口触发	按 USB 端口状态触发 LED 的 LuCI 界面。	
+luci-app-ledtrig-rssi	LED 信号触发	按 WiFi 信号强度(RSSI)触发 LED 的配置界面。	系统
+luci-app-ledtrig-switch	LED 交换机触发	按交换机状态触发 LED 的 LuCI 界面。	系统
+luci-app-ledtrig-usbport	LED USB口触发	按 USB 端口状态触发 LED 的 LuCI 界面。	系统
+luci-app-librespeed	LibreSpeed 测速	LibreSpeed 自建带宽测速服务的 LuCI 管理界面。	网络
 luci-app-libreswan	Libreswan IPSec	Libreswan IPSec VPN 的 LuCI 应用。	代理与VPN
 luci-app-linkease	易有云	易有云提供远程访问、文件管理、相册备份、文件同步和备份仓库能力。	NAS
 luci-app-linkeasefull	易有云完整版	易有云完整版提供本地 Web 桌面、内置 OpenWrt 管理和 8897 兼容入口，复用独立的易有云文件管理入口，运行时会停用标准版易有云。	NAS
 luci-app-linkeasefull-embed	易有云完整版	易有云完整版提供本地 Web 桌面、内置 OpenWrt 管理和 8897 兼容入口，复用独立的易有云文件管理入口，运行时会停用标准版易有云。	NAS
-luci-app-lldpd	LLDP 邻居发现	LLDP 链路层发现协议守护进程的 LuCI 界面。	
-luci-app-lorawan-basicstation	LoRaWAN 基站	LoRaWAN basicstation(基础基站)的 LuCI 界面。	
+luci-app-lldpd	LLDP 邻居发现	LLDP 链路层发现协议守护进程的 LuCI 界面。	网络
+luci-app-lorawan-basicstation	LoRaWAN 基站	LoRaWAN basicstation(基础基站)的 LuCI 界面。	网络
 luci-app-lucky	Lucky	动态域名ddns-go服务，替代socat主要用于公网IPv6 tcp/udp转内网ipv4，http/https反向代理。（若升级失败请卸载重装）	网络
-luci-app-lxc	LXC 容器	LXC 系统容器的 Web 管理界面。	
+luci-app-lxc	LXC 容器	LXC 系统容器的 Web 管理界面。	系统
 luci-app-memos	Memos知识管理	开源的极简的碎片化知识管理工具。	网络
 luci-app-mentohust	MentoHust 校园认证	MentoHust：校园网(城市热点 Dr.COM/深信服)认证客户端。	校园网与认证
 luci-app-mfun	MFUN	轻量的影音媒体库	NAS
@@ -138,62 +145,64 @@ luci-app-miair-next	MiAir Next	让小米小爱音箱化身 DLNA / AirPlay 接收
 luci-app-microsocks	MicroSocks 代理	MicroSocks 轻量 SOCKS5 代理的 LuCI 界面。	代理与VPN
 luci-app-minidlna	miniDLNA 媒体服务	miniDLNA 数字媒体(DLNA)服务器的配置界面。	NAS
 luci-app-mise	运行时环境	在持久磁盘管理多个固定版本的开发运行时及私有运行库。	开发工具
-luci-app-mjpg-streamer	MJPG 流媒体	mjpg-streamer USB 摄像头 MJPEG 流服务的配置模块。	
+luci-app-mjpg-streamer	MJPG 流媒体	mjpg-streamer USB 摄像头 MJPEG 流服务的配置模块。	多媒体
 luci-app-modem	移动通信模组	Modem 支持USB和PCIE两种通信方式接入的模块，支持多模块的信息查看和控制。	网络
-luci-app-modemband	4G/5G 频段设置	为 4G/5G 模块设置 LTE/5G 频段的 LuCI 界面。	
-luci-app-mosquitto	Mosquitto 消息服务	Mosquitto MQTT 消息代理基本参数的 Web 管理界面。	
+luci-app-modemband	4G/5G 频段设置	为 4G/5G 模块设置 LTE/5G 频段的 LuCI 界面。	网络
+luci-app-mosquitto	Mosquitto 消息服务	Mosquitto MQTT 消息代理基本参数的 Web 管理界面。	服务
 luci-app-msd_lite	msd_lite	Multi Stream daemon (msd) 程序的轻量级版本，用于通过HTTP管理网络上的IPTV流	服务
 luci-app-mtphotos	MTPhotos相册	MTPhotos是一款简单、好用的照片管理系统。	网络
 luci-app-multiaccountdial	多账号多拨	支持多账号的多拨插件	网络
-luci-app-music-remote-center	DAAP 音乐遥控	DAAP 遥控音乐服务器(PCHiFi 数字转盘遥控)的 LuCI 界面。	
-luci-app-mwan3	MWAN3 多线负载	MWAN3 多 WAN 口负载均衡/故障转移的 LuCI 界面。	
+luci-app-music-remote-center	DAAP 音乐遥控	DAAP 遥控音乐服务器(PCHiFi 数字转盘遥控)的 LuCI 界面。	多媒体
+luci-app-mwan3	MWAN3 多线负载	MWAN3 多 WAN 口负载均衡/故障转移的 LuCI 界面。	网络
 luci-app-mwan3helper	多线多拨	利用macvlan驱动创建多个虚拟WAN口，支持并发多拨，单线多拨/多线多拨，支持IPv6。	网络
 luci-app-mymind	MyMind思维导图	MyMind 是一个在线思维导图编辑器。	网络
-luci-app-n2n	n2n 组网	n2n P2P VPN/组网的配置模块。	
-luci-app-natmap	natmap 端口映射	natmap NAT 端口映射工具的 LuCI 界面。	
+luci-app-n2n	n2n 组网	n2n P2P VPN/组网的配置模块。	组网与内网穿透
+luci-app-natmap	natmap 端口映射	natmap NAT 端口映射工具的 LuCI 界面。	网络
 luci-app-natpierce	皎月连内网穿透	皎月连一键内网穿透是一款纯P2P连接软件，能够组建虚拟局域网或是将本地局域网内的主机端口直接映射到远程主机。	组网与内网穿透
 luci-app-navidrome	Navidrome音乐	Navidrome是开源音乐服务器，自建云端音乐播放器。	多媒体
 luci-app-netdata	NetData系统监控	一眼掌握机器运行状态/系统效能关键指标	监控与通知
 luci-app-nextcloud	nextcloud	数据的安全之家。根据您的设置，从任何设备访问和共享您的文件、日历、联系人、邮件等	NAS
 luci-app-nextdns	NextDNS	NextDNS 隐私 DNS 服务的 LuCI 界面。	DNS与广告屏蔽
 luci-app-nfs	NFS 网络共享	NFS 网络文件系统共享的 LuCI 界面。	NAS
-luci-app-nft-qos	nft QoS 限速	基于 nftables 的 QoS 带宽限速配置。	
-luci-app-ngrokc	ngrokc 内网穿透	ngrokc(ngrok 客户端)内网穿透的 LuCI 界面。	
+luci-app-nft-qos	nft QoS 限速	基于 nftables 的 QoS 带宽限速配置。	网络
+luci-app-ngrokc	ngrokc 内网穿透	ngrokc(ngrok 客户端)内网穿透的 LuCI 界面。	组网与内网穿透
 luci-app-njitclient	njit 校园认证	njit8021xclient 校园网 802.1X 认证的 LuCI 配置页面。	校园网与认证
 luci-app-nlbwmon	主机流量统计	一个对主机流量进行监控和分类统计的服务，有丰富的图表，数据更新频率较低	监控与通知
 luci-app-npc	NPS内网穿透客户端	NPS客户端，Nps是一种快速反向代理，可帮助您将NAT或防火墙后面的本地服务器公开到Internet。	组网与内网穿透
 luci-app-nps	Nps内网穿透	NPS服务端，Nps是一种快速反向代理，可帮助您将NAT或防火墙后面的本地服务器公开到Internet。	组网与内网穿透
 luci-app-nut	Nut	网络UPS工具配置。	网络
 luci-app-ocserv	OpenConnect VPN	OpenConnect(AnyConnect 兼容)VPN 服务端的 LuCI 界面。	代理与VPN
-luci-app-oled	OLED 屏幕设置	OLED 显示屏的 LuCI 配置应用。	
-luci-app-olsr	OLSR 路由	OLSR 无线 mesh 路由协议的配置与状态模块。	
-luci-app-olsr-services	OLSR 服务列表	显示 OLSR nameservice 插件通告服务的 LuCI 界面。	
-luci-app-olsr-viz	OLSR 拓扑可视化	OLSR 网络拓扑可视化的 LuCI 界面。	
-luci-app-omcproxy	omcproxy 组播代理	omcproxy IGMP/MLD 组播代理(IPTV)的 LuCI 界面。	
+luci-app-oled	OLED 屏幕设置	OLED 显示屏的 LuCI 配置应用。	系统
+luci-app-olsr	OLSR 路由	OLSR 无线 mesh 路由协议的配置与状态模块。	网络
+luci-app-olsr-services	OLSR 服务列表	显示 OLSR nameservice 插件通告服务的 LuCI 界面。	网络
+luci-app-olsr-viz	OLSR 拓扑可视化	OLSR 网络拓扑可视化的 LuCI 界面。	网络
+luci-app-olsrd2	OLSRv2 路由	OLSRv2（OLSR 第二代）mesh 路由协议的 LuCI 界面。	网络
+luci-app-omcproxy	omcproxy 组播代理	omcproxy IGMP/MLD 组播代理(IPTV)的 LuCI 界面。	服务
 luci-app-oneapi	OneAPI	OneAPI 是LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek。	人工智能
 luci-app-openclash	OpenClash	OpenClash(Clash 规则代理)的 LuCI 界面。	代理与VPN
 luci-app-openclawmgr	OpenClaw Launcher	在 OpenWrt 上原生安装、启动并管理官方 OpenClaw。	人工智能
 luci-app-opencode	OpenCode	在 iStoreOS 上安装并通过浏览器终端运行 OpenCode 编码代理。	人工智能
 luci-app-openlist	OpenList网盘	一个支持多存储的文件列表程序，提供 WEB 界面和 WebDAV/FTP/SFTP 服务。AList 的直接替代品，具有长期治理、无隐藏风险和完全透明性，旨在保护开源免受基于信任的攻击。	网络
+luci-app-openthread	OpenThread	OpenThread（Thread 低功耗 mesh 网络协议）边界路由器的 LuCI 配置界面。	网络
 luci-app-openvpn	OpenVPN	OpenVPN VPN 的 LuCI 界面。	代理与VPN
 luci-app-openvpn-server	OpenVPN 服务端	OpenVPN 服务端的 LuCI 界面。	代理与VPN
 luci-app-openwebui	OpenWebUI	Open WebUI 是一款可扩展、自托管的 AI 界面，能够无缝适配您的工作流程，且所有操作均可完全离线运行。	人工智能
-luci-app-openwisp	OpenWISP	OpenWISP 网络管理 agent 配置的 LuCI 界面。	
-luci-app-oscam	OSCam	OSCam 条件接收软 cam 的 LuCI 界面。	
+luci-app-openwisp	OpenWISP	OpenWISP 网络管理 agent 配置的 LuCI 界面。	网络
+luci-app-oscam	OSCam	OSCam 条件接收软 cam 的 LuCI 界面。	多媒体
 luci-app-owntone	Owntone音乐平台	Owntone是一个支持iTunes, AirPlay, Chromecast等的音乐串流平台。	多媒体
-luci-app-p910nd	p910nd 打印服务	p910nd 网络打印服务器的 LuCI 模块。	
-luci-app-package-manager	软件包管理	软件包(opkg)管理应用。	
-luci-app-pagekitec	PageKite 内网穿透	PageKite 反向代理/内网穿透的 LuCI 界面。	
+luci-app-p910nd	p910nd 打印服务	p910nd 网络打印服务器的 LuCI 模块。	服务
+luci-app-package-manager	软件包管理	软件包(opkg)管理应用。	系统
+luci-app-pagekitec	PageKite 内网穿透	PageKite 反向代理/内网穿透的 LuCI 界面。	组网与内网穿透
 luci-app-passwall	PassWall	PassWall 多协议代理的 LuCI 界面。	代理与VPN
-luci-app-pbr	策略路由(PBR)	策略路由(PBR)服务的 Web 配置界面。	
+luci-app-pbr	策略路由(PBR)	策略路由(PBR)服务的 Web 配置界面。	网络
 luci-app-penpot	Penpot设计平台	Penpot是第一个开源的便于团队协作的在线设计平台。	网络
 luci-app-pgyvpn	贝锐蒲公英	贝锐蒲公英SD-WAN，为个人和企业用户提供简单、安全、稳定、灵活的异地组网方案。让用户不受地域及公网IP限制，快速组建异地虚拟局域网络，打破信息传输壁垒，解决数据远程互访的难题。	组网与内网穿透
 luci-app-photoprism	PhotoPrism相册管理	PhotoPrism是一个AI驱动的相册管理应用。	多媒体
 luci-app-picoclaw	PicoClaw AI 助手	PicoClaw 轻量级AI助手的LuCI管理界面。支持服务监控、配置编辑、通道管理、聊天交互、硬件控制、技能系统、定时任务、MCP服务、模型与认证、推理强度、搜索引擎配置、5语言国际化。	人工智能
 luci-app-plex	Plex影院	Plex是一个多媒体串流平台，可以让您方便地管理和串流您的媒体。	多媒体
 luci-app-poweroff	关机	简单的关机	系统
-luci-app-pppoe-relay	PPPoE 中继	PPPoE Relay(中继)的 LuCI 界面。	
-luci-app-pppoe-server	PPPoE 服务端	PPPoE 服务端的 LuCI 界面。	
+luci-app-pppoe-relay	PPPoE 中继	PPPoE Relay(中继)的 LuCI 界面。	网络
+luci-app-pppoe-server	PPPoE 服务端	PPPoE 服务端的 LuCI 界面。	网络
 luci-app-privoxy	Privoxy 代理	Privoxy Web 代理的 LuCI 界面。	代理与VPN
 luci-app-ps3netsrv	ps3netsrv 游戏共享	ps3netsrv：为 PS3 提供网络共享游戏文件的 LuCI 界面。	NAS
 luci-app-pushbot	全能推送PushBot	用于OpenWRT/LEDE路由器上进行微信/Telegram/钉钉/飞书/推送的插件	监控与通知
@@ -201,76 +210,81 @@ luci-app-pve	Proxmox虚拟机(PVE)	运行在 iStoreOS 上面的 Proxmox(PVE) 虚
 luci-app-qbittorrent	qBittorrent下载器	专业磁力种子下载工具。	下载
 luci-app-qbittorrent-ee	qBittorrent增强版	专业磁力种子下载工具。相比官方版本增加自动屏蔽吸血客户端功能。	下载
 luci-app-qiyougamebooster	奇游联机宝加速器	付费游戏加速器 (开启服务后，使用联机宝APP绑定路由器并指定加速主机)。	网络
-luci-app-qos	QoS 限速	QoS 服务质量(带宽限速)配置模块。	
-luci-app-radicale2	Radicale 日历服务	Radicale CalDAV/CardDAV 日历与通讯录服务的 LuCI 界面。	
-luci-app-ramfree	内存清理	ramfree 释放内存(清理缓存)的 LuCI 界面。	
+luci-app-qos	QoS 限速	QoS 服务质量(带宽限速)配置模块。	网络
+luci-app-radicale2	Radicale 日历服务	Radicale CalDAV/CardDAV 日历与通讯录服务的 LuCI 界面。	服务
+luci-app-radicale3	Radicale3 日历服务	Radicale v3 CalDAV/CardDAV 日历与通讯录服务的 LuCI 界面。	服务
+luci-app-ramfree	内存清理	ramfree 释放内存(清理缓存)的 LuCI 界面。	系统
 luci-app-rclone	Rclone	Rclone是一个用于同步云平台文件和目录的工具	服务
 luci-app-rebatedog	旺财狗	一款跨平台的淘客发单系统	NAS
 luci-app-routerdog	路由狗	为iStoreOS和Openwrt提供NAS界面和APP	NAS
-luci-app-rp-pppoe-server	RP-PPPoE 服务端	Roaring Penguin PPPoE 服务端的 LuCI 界面。	
+luci-app-rp-pppoe-server	RP-PPPoE 服务端	Roaring Penguin PPPoE 服务端的 LuCI 界面。	网络
 luci-app-rtbwmon	实时流量	实时查看客户端网速，无后台服务	监控与通知
 luci-app-rtp2httpd	rtp2httpd	面向 IPTV 场景的组播、RTSP、HTTP 流媒体转发服务，内置状态页面和 Web 播放器。可替代 udpxy 和 msd_lite。	服务
 luci-app-runmynas	RunMyNAS自定义固件	RunMyNAS可以让你根据自己的需要，自定义自己的 iStoreOS 系统。	网络
-luci-app-rustdesk-server	RustDesk 服务端	RustDesk 远程桌面服务端(rustdesk-server)的 LuCI 界面。	
+luci-app-rustdesk-server	RustDesk 服务端	RustDesk 远程桌面服务端(rustdesk-server)的 LuCI 界面。	组网与内网穿透
 luci-app-samba4	Samba4 文件共享	Samba 4 SMB/CIFS 文件服务器的网络共享配置。	NAS
 luci-app-scutclient	SCUT 校园认证	scutclient 校园网认证的 LuCI 界面。	校园网与认证
-luci-app-ser2net	ser2net 串口网络	ser2net 串口转网络服务的 LuCI 界面。	
+luci-app-ser2net	ser2net 串口网络	ser2net 串口转网络服务的 LuCI 界面。	服务
 luci-app-serverchan	微信推送ServerChan	用于OpenWRT/LEDE路由器上进行微信/Telegram推送的插件	监控与通知
 luci-app-shadowrt	ShadoWRT	ShadoWRT（系统分身）可创建管理 iStoreOS/OpenWRT 的分身，分身可跟随本体升级且保留数据	系统
+luci-app-siitwizard	SIIT 过渡向导	SIIT（IPv4-over-IPv6 无状态转换，RFC 7915）配置向导的 LuCI 界面。	网络
 luci-app-smartdns	smartdns	SmartDNS是一个运行在本地的DNS服务器，SmartDNS接受本地客户端的DNS查询请求，从多个上游DNS服务器获取DNS查询结果，并将访问速度最快的结果返回给客户端，提高网络访问速度。 同时支持指定特定域名IP地址，并高性匹配，达到过滤广告的效果。	网络
-luci-app-sms-tool-js	短信工具	sms-tool：发送短信/USSD/AT 指令(4G/5G 模块)的界面。	
-luci-app-snmpd	SNMP 监控	net-snmp SNMP 服务常用配置项的 LuCI 界面。	
+luci-app-sms-tool-js	短信工具	sms-tool：发送短信/USSD/AT 指令(4G/5G 模块)的界面。	网络
+luci-app-snmpd	SNMP 监控	net-snmp SNMP 服务常用配置项的 LuCI 界面。	监控与通知
 luci-app-socat	Socat端口转发	Socat 是 Linux 下的一个多功能的网络工具，名字来由是「Socket CAT」。此插件基于 Socat 实现跨协议端口转发	网络
 luci-app-softether	SoftEther 管理	SoftEther VPN 管理应用的 LuCI 界面。	代理与VPN
 luci-app-softethervpn	SoftEtherVPN	SoftEtherVPN 的 LuCI 界面。	代理与VPN
-luci-app-splash	DHCP 认证门户	Freifunk DHCP-Splash 认证门户的 LuCI 应用。	
-luci-app-spotifyd	spotifyd	spotifyd：Spotify Connect 播放守护进程的 LuCI 界面。	
-luci-app-sqm	SQM 智能队列	SQM 智能队列管理(缓解缓冲膨胀)的 LuCI 界面。	
+luci-app-splash	DHCP 认证门户	Freifunk DHCP-Splash 认证门户的 LuCI 应用。	校园网与认证
+luci-app-spotifyd	spotifyd	spotifyd：Spotify Connect 播放守护进程的 LuCI 界面。	多媒体
+luci-app-sqm	SQM 智能队列	SQM 智能队列管理(缓解缓冲膨胀)的 LuCI 界面。	网络
 luci-app-squid	Squid 代理	Squid 代理/缓存服务器的 LuCI 界面。	代理与VPN
 luci-app-sshtunnel	SSH 隧道	sshtunnel SSH 隧道(SOCKS 代理)的 LuCI 界面。	代理与VPN
-luci-app-statistics	流量统计	LuCI 统计应用(网络流量/系统指标采集)。	
+luci-app-statistics	流量统计	LuCI 统计应用(网络流量/系统指标采集)。	监控与通知
 luci-app-strongswan-swanctl	strongSwan IPSec	基于 swanctl 的 strongSwan IPSec 状态与配置。	代理与VPN
 luci-app-sunpanel	SunPanel导航页	一个易用好看的NAS导航页。	网络
 luci-app-syncdial	多线多拨	利用macvlan驱动创建多个虚拟WAN口，支持并发多拨，单线多拨/多线多拨，支持IPv6。	网络
-luci-app-syncthing	Syncthing 同步	Syncthing 点对点文件同步的 LuCI 界面。	
+luci-app-syncthing	Syncthing 同步	Syncthing 点对点文件同步的 LuCI 界面。	NAS
 luci-app-systools	系统便利工具	一些便利的工具集，方便修复一些问题，一键开关 IPv6。	系统
 luci-app-sysuh3c	SYSU 校园认证	sysuh3c：SYSU 校园网 H3C 802.1X 认证客户端的 LuCI 界面。	校园网与认证
 luci-app-tailscale-community	Tailscale（社区版）	基于 WireGuard 协议的简单易用虚拟局域网服务	组网与内网穿透
 luci-app-tailscaler	Tailscale（已废弃）	基于 WireGuard 协议的简单易用虚拟局域网服务。已废弃，请卸载并迁移到Tailscale（社区版）	组网与内网穿透
 luci-app-timecontrol	简单网络管控	简单的网络管控工具集，限制上网时间，限制访问网站等	网络
-luci-app-timewol	定时网络唤醒	Timewol 定时 Wake-on-LAN 网络唤醒的 LuCI 界面。	
+luci-app-timewol	定时网络唤醒	Timewol 定时 Wake-on-LAN 网络唤醒的 LuCI 界面。	网络
 luci-app-tinyproxy	Tinyproxy 代理	Tinyproxy HTTP(S) 代理的 LuCI 配置。	代理与VPN
 luci-app-tor	Tor	Tor 匿名网络代理的 LuCI 配置界面。	代理与VPN
 luci-app-transmission	Transmission	专业磁力种子下载工具	下载
-luci-app-travelmate	Travelmate	Travelmate 移动路由自动上行(多 WLAN 切换)的 LuCI 界面。	
-luci-app-ttyd	ttyd 网页终端	ttyd：在网页中共享终端的命令行工具。	
+luci-app-travelmate	Travelmate	Travelmate 移动路由自动上行(多 WLAN 切换)的 LuCI 界面。	网络
+luci-app-ttyd	ttyd 网页终端	ttyd：在网页中共享终端的命令行工具。	工具
 luci-app-typecho	TypeCho博客	TypeCho 是一个轻量级博客。	网络
-luci-app-ua2f	ua2f	ua2f 的 LuCI 配置界面。	
+luci-app-ua2f	ua2f	ua2f 的 LuCI 配置界面。	校园网与认证
 luci-app-ubuntu2	Ubuntu	带Web远程桌面的高性能Docker版Ubuntu。	系统
 luci-app-udpxy	udpxy	udpxy是UDP到HTTP的多播流量中继守护程序	服务
 luci-app-uhttpd	uHTTPd	uHTTPd服务配置	服务
-luci-app-unblockneteasemusic	网易云音乐解锁	unblockneteasemusic：解锁网易云音乐(灰色歌曲)的 LuCI 界面。	
+luci-app-unblockneteasemusic	网易云音乐解锁	unblockneteasemusic：解锁网易云音乐(灰色歌曲)的 LuCI 界面。	多媒体
 luci-app-unbound	Unbound DNS	Unbound 递归 DNS 解析器的配置界面。	DNS与广告屏蔽
 luci-app-unifi	Unifi控制器	Ubnt AC 控制器。	网络
-luci-app-upnp	UPnP	UPnP IGD 与 PCP/NAT-PMP 端口映射的配置模块。	
+luci-app-upnp	UPnP	UPnP IGD 与 PCP/NAT-PMP 端口映射的配置模块。	网络
 luci-app-ups-manager	UPS电源管理	现代化企业级 UPS 电源管理系统，提供设备自动发现、市电质量监测、停电告警与自动关机保护。	系统
 luci-app-uptimekuma	UptimeKuma	Uptime Kuma 是一款易于使用的自托管监控工具。	网络
-luci-app-usb-printer	USB 打印共享	通过 TCP/IP 共享 USB 打印机的 LuCI 界面。	
-luci-app-usteer	USTeer 无线引导	usteer 无线客户端引导(漫游/频段)的 LuCI 界面。	
+luci-app-usb-printer	USB 打印共享	通过 TCP/IP 共享 USB 打印机的 LuCI 界面。	服务
+luci-app-usteer	USTeer 无线引导	usteer 无线客户端引导(漫游/频段)的 LuCI 界面。	网络
+luci-app-ustreamer	ustreamer 视频流	ustreamer USB 摄像头流媒体服务的 LuCI 配置界面。	多媒体
 luci-app-uugamebooster	UU游戏加速器	付费游戏加速器 (开启服务后，使用手机APP绑定路由器并指定加速主机)。	网络
 luci-app-v2raya	v2rayA	v2rayA(V2Ray 代理)的 LuCI 界面。	代理与VPN
 luci-app-vaultwarden	Vaultwarden私人密码箱	Vaultwarden是Rust开发的Bitwarden服务器(私人密码箱)，包括Web Vault。	网络
 luci-app-virtualdog	VirtualDog虚拟机	基于Qemu的虚拟机	工具
 luci-app-vlmcsd	KMS服务器	KMS服务器可用于激活Windows或Office	网络
-luci-app-vnstat2	vnStat 流量统计	vnStat 2 网络流量统计的 LuCI 界面。	
+luci-app-vnstat2	vnStat 流量统计	vnStat 2 网络流量统计的 LuCI 界面。	监控与通知
 luci-app-vsftpd	FTP服务器	一个完全免费的、开放源代码的ftp服务器软件	服务
 luci-app-wan-mac	MAC地址生成器	方便地修改WAN口MAC地址，可指定前缀随机生成MAC地址.（只支持 OpenWRT 21 以上）	网络
-luci-app-watchcat	Watchcat 看门狗	Watchcat 网络监测守护(断网自动重启/重连)的 LuCI 界面。	
-luci-app-wechatpush	微信推送	wechatpush 微信消息推送的 LuCI 界面。	
-luci-app-wifischedule	WiFi 定时开关	按计划定时开关 WiFi 的 LuCI 界面。	
-luci-app-wol	网络唤醒	Wake-on-LAN 网络唤醒的 LuCI 界面。	
-luci-app-xfrpc	xfrpc 内网穿透	xfrpc(frp 客户端)内网穿透的 LuCI 界面。	
-luci-app-xinetd	xinetd 服务管理	xinetd 超级守护进程(互联网服务管理)的 LuCI 界面。	
+luci-app-watchcat	Watchcat 看门狗	Watchcat 网络监测守护(断网自动重启/重连)的 LuCI 界面。	监控与通知
+luci-app-wechatpush	微信推送	wechatpush 微信消息推送的 LuCI 界面。	监控与通知
+luci-app-weechat	WeeChat IRC	WeeChat IRC 客户端的 LuCI 支持（默认 weechat-minimal 无头守护进程）。	工具
+luci-app-wifihistory	WiFi 连接历史	查看 Wi-Fi 连接历史记录，支持清空记录。	监控与通知
+luci-app-wifischedule	WiFi 定时开关	按计划定时开关 WiFi 的 LuCI 界面。	网络
+luci-app-wol	网络唤醒	Wake-on-LAN 网络唤醒的 LuCI 界面。	网络
+luci-app-xfrpc	xfrpc 内网穿透	xfrpc(frp 客户端)内网穿透的 LuCI 界面。	组网与内网穿透
+luci-app-xinetd	xinetd 服务管理	xinetd 超级守护进程(互联网服务管理)的 LuCI 界面。	服务
 luci-app-xlnetacc	迅雷快鸟	上网提速工具	网络
 luci-app-xteve	Xteve	Xteve是一个在线电视源的代理工具。	多媒体
 luci-app-xunlei	迅雷下载	迅雷是一个常用的下载工具。本插件可部署 cnk3x 封装的 Docker 版迅雷。	下载

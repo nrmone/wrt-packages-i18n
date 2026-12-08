@@ -449,7 +449,7 @@ def self_test():
 
     cases = []
     # 验证项 6 的真实例子
-    cases.append(("luci-i18n-adguardhome-zh-cn", "luci-app-adguardhome 在主表则 rule2 命中；当前在 todo（缺中文名），故应 rule4"))
+    cases.append(("luci-i18n-adguardhome-zh-cn", "luci-app-adguardhome 已入主表（2026-12-08 补 todo），rule2 应命中"))
     cases.append(("luci-i18n-base-zh-cn", "走 alias：base→luci-base，但 luci-base 非应用主包不在主表，故无中文名"))
     cases.append(("luci-app-openclash", "rule1 精确（openclash 无 zh-cn 语言包但主表有它）"))
     # 大小写不折叠：合成一个含大写的包名
