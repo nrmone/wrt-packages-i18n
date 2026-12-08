@@ -10,3 +10,6 @@ plans/
 __pycache__/
 *.pyc
 .venv
+
+# idea
+.idea/
